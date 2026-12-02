@@ -1,3 +1,5 @@
+
+
 # Smart Task Scheduler Using Four Algorithmic Approaches
 
 ## 📌 Project Overview
@@ -48,7 +50,9 @@ smart-task-scheduler/
 The application compares the four approaches based on their scheduling results and time complexity.
 
 ## 👩‍💻 Author
-Add your name here.
+S.Dilip Reddy
+sec 6
+prn number:250200117
 
 ## 📄 License
 This project is created for educational purposes.
