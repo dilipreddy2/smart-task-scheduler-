@@ -50,9 +50,10 @@ smart-task-scheduler/
 The application compares the four approaches based on their scheduling results and time complexity.
 
 ## 👩‍💻 Author
-S.Dilip Reddy
-sec 6
-prn number:250200117
+
+ **Name:** S. Dilip Reddy
+ **Section:** 6
+ **PRN Number:** 250200117
 
 ## 📄 License
 This project is created for educational purposes.
